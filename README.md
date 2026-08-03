@@ -55,11 +55,3 @@ with source policy references.
   limitation of using a small, non-fine-tuned model, as noted in the 
   original assignment brief.
 
-## Tools Used
-
-Python, TensorFlow/Keras, scikit-learn, NLTK, sentence-transformers, 
-Hugging Face Transformers (flan-t5-small), pandas, matplotlib, seaborn
-
-## Notebook
-
-[waste_management_summative.ipynb](./waste_management_summative.ipynb)
